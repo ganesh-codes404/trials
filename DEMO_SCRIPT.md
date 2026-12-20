@@ -4,6 +4,8 @@
 
 **DO** = what to do on the laptop. **CODE** = switch to that browser tab. Everything else is what you say.
 
+**How to read it:** one block is one breath. Finish the block, breathe at the gap, look up, then go on. If you slip, stop, breathe, and say the whole block again. You can cut the slip out later.
+
 ---
 
 ## Before you record
@@ -27,7 +29,7 @@
 
 ---
 
-# Part 1: the product, as I'd present it to a customer (about 5 minutes)
+# Part 1: the product (about 5 minutes)
 
 ## 1. Opening
 
@@ -35,25 +37,36 @@
 
 **DO:** App A, home page. Don't click yet.
 
-Hi, I'm Ganesh, and this is my submission for the squat analysis assignment.
-
+Hi, I'm Ganesh.  
+This is my squat analysis app.  
 It's called Squat Check.
 
-For the first five minutes I'll present it the way I would to a customer, say the owner of a gym.
+First, I'll show it to you  
+the way I'd show a customer.  
+Let's say you own a gym.
 
-Then I'll show you how it works, what I checked, and where it went wrong.
+After that, I'll show you how it works,  
+and where it went wrong.
 
-So, as a gym owner: your members squat when no coach is watching.
+So, you own a gym.  
+Your members train  
+when no coach is around.
 
-They can film themselves, but then they have to judge the video themselves.
+They can film themselves.  
+But who checks the video?
 
-And two coaches may give them two different answers.
+That's what this app does.  
+You give it a video from the side.  
+It finds every rep.  
+Then it checks each one  
+against one written guide.
 
-Squat Check takes a side-view video, finds every rep, and checks it against one written standard.
+For every result, you see the number,  
+the moment in the video,  
+and the page in the guide.
 
-Every result shows the measurement, the moment in the video, and the page of the standard it came from.
-
-If the video can't show something, it says so.
+And if the video can't show something,  
+the app tells you.
 
 ---
 
@@ -63,19 +76,25 @@ If the video can't show something, it says so.
 
 **DO:** Click **Upload a video** and pick `common_sample.mp4`. Let the progress screen run while you talk.
 
-Your member opens a link and picks a video.
+Your member opens a link  
+and picks a video.  
+That's all.  
+No install, and no account.
 
-There's nothing to install and no account.
+The video stays on their own device.  
+All the work happens in the browser.
 
-The analysis runs inside their browser, so the video never leaves their device.
+That matters.  
+Not everyone wants their gym video  
+on someone else's server.
 
-People don't always want gym videos of themselves on someone else's server.
+It also keeps the cost down.  
+I don't pay for a server  
+to study each video.
 
-It also means there's no server cost for analysing a video.
-
-They can see what it's doing at each step.
-
-It usually takes about a minute.
+While it runs,  
+you can see each step.  
+It takes about a minute.
 
 ---
 
@@ -85,137 +104,173 @@ It usually takes about a minute.
 
 **DO:** Point at the four numbers, **Fix first**, then the **AI coach** box. Play one rep.
 
-Here's what they get.
+And here's the result.
 
-Two reps.
+It found two reps.  
+No checks passed.  
+Three did not pass.  
+And nine say "cannot assess".
 
-Nothing meets the standard, three checks don't, and nine can't be assessed from this video.
+Nine is a lot.  
+I did that on purpose,  
+and I'll explain why later.
 
-I'll come back to that nine, because it's deliberate.
+The first thing to fix is depth.  
+This lifter needs to go lower.
 
-The first thing to fix is depth: this lifter isn't going low enough.
+Below that, you get the reason  
+in plain words,  
+with page numbers.
 
-Below that is an explanation in plain words, with page numbers.
+(If the coach is still writing, say: "The words take a few more seconds. The results are already done.")
 
-On the video they can see what the app saw: the body points, the plate, and the path of the bar.
-
-(If the coach is still writing: "The explanation takes a few more seconds. The results are already final without it.")
+Now look at the video.  
+You can see the body points,  
+the plate,  
+and the path of the bar.
 
 ---
 
-## 4. A good squat, and two objections
+## 4. A good squat, and two questions
 
 *3:30 to 5:00*
 
 **DO:** Go to app B. Upload the JET Coaching clip (about 45 seconds; cut the wait). Scroll to the green depth card.
 
-It isn't only there to find faults.
+The app can also say "well done".
 
-This is a public clip from JET Coaching: three deep squats without a bar.
+This is a public clip  
+from JET Coaching.  
+Three deep squats, with no bar.
 
-Depth meets the standard on all three.
+Depth is good on all three.  
+The bar checks say "cannot assess",  
+because there is no bar.
 
-The bar checks say "cannot assess", because there's no bar to measure.
+Now, if I owned the gym,  
+I'd ask two things.
 
-If I were the gym owner, I'd have two objections.
+One.  
+Does this replace my coaches?  
+No.  
+It looks at six things, from one side.  
+A coach sees much more.  
+This is for when no coach is there.
 
-First: does this replace my coaches?
+Two.  
+What if my coaches teach it another way?  
+Then you change the guide.  
+I'll do that in front of you, soon.
 
-No.
-
-It checks six things from one side.
-
-A coach sees much more.
-
-This is for the sets nobody is watching.
-
-Second: what if my coaches teach it differently?
-
-Then you change the standard.
-
-It's a separate file, and I'll change a rule in front of you in a few minutes.
-
-Before selling this, I'd want to find out from a few real gyms whether "cannot assess" builds trust or just annoys people.
-
-I haven't done that yet.
+There's one thing I don't know yet.  
+Will people trust an app  
+that says "I can't tell"?  
+I'd ask a few real gyms  
+before I try to sell it.
 
 ---
 
 # Part 2: how it works (about 10 minutes)
 
-## 5. The path from video to result
+## 5. From video to result
 
 *5:00 to 6:15*
 
 **DO:** Open **04 How it works**. Scroll slowly.
 
-Now, how it works.
+Now, how does it work?
 
-There are five steps.
+First, a model from Google  
+finds the body in each frame.  
+Next, the app finds the plate.  
+That tells it where the bar is.
 
-A pose model, Google's MediaPipe, finds the body points in each frame.
+Then it finds the reps.  
+And it measures six things.
 
-A plate tracker finds the bar.
+Depth.  
+Bar over the foot.  
+Bar path.  
+Back angle.  
+Knee position.  
+And hip drive.
 
-Then the app finds the reps, and measures six things: depth, bar over the middle of the foot, bar path, back angle, knee position and hip drive.
+Last, it checks each number  
+against the rules.
 
-Last, a rule engine compares each measurement with the standard.
+**CODE:** tab 1 (Cmd+2), [pipeline.ts:73-88](https://github.com/ganesh-codes404/squat-check/blob/571ff71/src/analysis/pipeline.ts#L73-L88).
 
-**CODE:** tab 1 (Cmd+2), pipeline.ts:73-88.
+Here is that path in the code.
 
-Here's that path in the code.
+Get the frames.  
+Find the reps, and measure them.  
+Then do one more check  
+at the bottom of each rep.  
+I'll come back to that one.
 
-Capture the frames.
+The AI coach does not decide the result.  
+Plain code does.  
+I chose that on purpose,  
+because plain code is easy to check.
 
-Turn them into reps and measurements.
-
-Then run one extra check at the bottom of each rep, which I'll come to.
-
-No language model decides the result.
-
-I chose that on purpose: ordinary code is easier to check, and the same measurement and rule always give the same answer.
-
-The main trade-off was running everything in the browser.
-
-It's private and free to run, but it depends on the user's device and browser.
+There's a trade-off, too.  
+It all runs in the browser.  
+That's private, and it's free to run.  
+But it depends on your device.
 
 ---
 
-## 6. One result in detail
+## 6. One result up close
 
 *6:15 to 7:30*
 
 **DO:** Go back to app A, where the sample is still open. Click **Rep 1**, go to the depth card and click the time, **1.68 s · frame 50**.
 
-This is your sample video, and the depth result on rep one.
+This is your sample video.  
+Let's look at depth, on rep one.
 
-Your document says the crease of the hip must go below the top of the kneecap.
+Your guide says the hip must go  
+below the top of the knee.  
+Here, it stayed above.
 
-Here the hip stayed above it by about twenty-five percent of the thigh length, plus or minus twelve.
+By how much?  
+About twenty-five percent  
+of the thigh length.  
+Give or take twelve.
 
-I click the time, and the video jumps to that frame, so you can check it yourself.
+I click the time,  
+and the video goes to that frame.  
+So you can check it yourself.
 
-Solid points were seen clearly.
+A solid dot means  
+the app saw that point clearly.  
+A hollow dot is a guess.  
+The app never uses a guess  
+to pass or fail you.
 
-Hollow ones are estimates, and an estimated point is never used for a pass or a fail.
+**CODE:** tab 2 (Cmd+3), [process.ts:486-489](https://github.com/ganesh-codes404/squat-check/blob/571ff71/src/analysis/process.ts#L486-L489).
 
-**CODE:** tab 2 (Cmd+3), process.ts:486-489.
+This is where that number is made.
 
-This is that number.
+It finds the top of the knee.  
+Then it checks how far  
+the hip is below it.  
+It divides that by the thigh length.  
+So it works for tall and short people.
 
-It estimates the top of the kneecap, then measures how far the hip is below it, as a percentage of the thigh.
+**CODE:** tab 3 (Cmd+4), [skill.ts:151-152](https://github.com/ganesh-codes404/squat-check/blob/571ff71/src/skill/skill.ts#L151-L152).
 
-So the lifter's height doesn't matter.
+And this line makes the call.
 
-**CODE:** tab 3 (Cmd+4), skill.ts:151-152.
+Every number has an error margin.
 
-And this line makes the decision.
+If you clear the limit  
+by more than the margin, you pass.  
+If you miss it  
+by more than the margin, you don't.
 
-If the value clears the limit by more than its error margin, it meets.
-
-If it misses by more than the margin, it doesn't.
-
-Anything in between is "cannot assess".
+Anything in between  
+is "cannot assess".
 
 ---
 
@@ -225,205 +280,264 @@ Anything in between is "cannot assess".
 
 **DO:** Click **Rep 2** and show its depth card.
 
-Now the same check on rep two.
+Now the same check, on rep two.  
+It says "cannot assess".  
+Why?
 
-Cannot assess.
+The app flips the picture,  
+like a mirror,  
+and asks the model again.
 
-The app also shows the pose model a mirror image of the bottom of the squat.
+It's the same squat.  
+So the answer should be the same.
 
-It's the same squat, so the answer should be the same.
+But here, it moved  
+by about thirty percent.
 
-On rep two it moved by about thirty percent of the thigh length.
+The model doesn't agree with itself.  
+So the app should not sound sure.
 
-If the model doesn't agree with itself, the app shouldn't sound sure.
+**CODE:** tab 4 (Cmd+5), [process.ts:810-813](https://github.com/ganesh-codes404/squat-check/blob/571ff71/src/analysis/process.ts#L810-L813).
 
-**CODE:** tab 4 (Cmd+5), process.ts:810-813.
+Here it is in the code.
 
-Here it is.
+If the mirror answer moves  
+by more than the margin,  
+the margin grows to match.
 
-If the mirrored answer moved by more than the error margin, the margin grows to match.
+This came from a real mistake.
 
-This came from testing.
+I tested a mirror copy of your video.  
+The real one failed on depth.  
+The mirror copy passed.
 
-A mirrored copy of this video once got "meets" on depth, while the original got "does not meet".
-
-A confident wrong answer is the worst kind of mistake, so the app now has this check.
+It was wrong,  
+and it sounded sure.  
+That's the worst kind of mistake.  
+So I added this check.
 
 **DO:** Go to app B, click **New video** and upload `lowres.webm` (about 35 seconds; cut the wait). Show the warning, then a depth card.
 
-You also asked for a difficult recording.
+You also asked for a hard video.
 
-This is your sample shrunk to a very small size, so I know what the right answer is.
+This is your sample again,  
+but made very small.  
+So I know what the answer should be.
 
-An early version said depth "meets" here.
-
+An early version passed it on depth.  
 That was wrong.
 
-Now it warns that the lifter is too small in the picture, refuses to judge the body position, and says how to film it better.
+Now it gives a warning.  
+It says the person is too small  
+in the picture.  
+It won't judge the body.  
+And it tells you  
+how to film it better.
 
 ---
 
-## 8. Change a rule, change the result
+## 8. Change a rule
 
 *9:30 to 11:15*
 
-**DO:** Go to app A. Open **03 The standard**. Scroll through the table, then down to the editor. Find the depth rule (the first `meets_when`): `meets_when: { op: gt, value: 0 }`
+**DO:** Go to app A. Open **03 The standard**. Scroll down the page to **02 Edit the skill**. Scroll *inside the text box* to the depth rule, or press Cmd+F and search for `op: gt`. The line is `meets_when: { op: gt, value: 0 }`.
 
-You said you might change a rule, so here's what happens.
+You said you might change a rule.  
+So let's try it.
 
-This is your document turned into a skill file.
+This is your guide,  
+turned into a file the app can read.
 
-It has thirty short quotes with page numbers, and a script checks that each quote really is on its page.
+It has thirty short quotes,  
+each with a page number.  
+A script checks  
+that every quote is on its page.
 
-It also lists what a side view can't show, like stance width, and why.
+It also lists  
+what a side view can't show.
 
-Here's the depth rule.
-
-Zero means the hip must be below the kneecap.
-
-I'll relax it to minus forty.
+Here is the rule for depth.  
+Zero means the hip  
+must go below the knee.  
+I'll change it to minus forty.
 
 **DO:** Change `0` to `-40`. Click **Apply and re-assess**. Open **01 Analyse** and show rep 1 depth. It now says **Meets**.
 
-Same video, same measurement, but now it meets the rule.
+It's the same video.  
+It's the same number.  
+But now it passes.
 
-I'll try something closer: minus thirty.
+Let's try one more.  
+Minus thirty.
 
 **DO:** Go back to **03 The standard**, change `-40` to `-30`, apply, and open rep 1 again. It now says **Cannot assess**.
 
 Now it's too close to call.
 
-The measurement is about five away from the limit, and the error margin is twelve.
+We are about five away from the limit.  
+But the margin is twelve.
 
-**CODE:** tab 5 (Cmd+6), criteria.yaml:67-74.
+**CODE:** tab 5 (Cmd+6), [criteria.yaml:67-74](https://github.com/ganesh-codes404/squat-check/blob/571ff71/skill/criteria.yaml#L67-L74).
 
-This is the same rule in the repo.
+This is the same rule in the code.
 
-It holds the limit, and it says whether that limit comes from the document or is my own tolerance.
+It also says  
+where the limit came from.  
+This one is from your guide.
 
-This one is your document's.
+Some parts of the guide  
+only say "about", or "a little".  
+There, I had to pick a number.  
+And the app says that it's mine.
 
-Where the document only says "about" or "a little", I had to pick a number, and it's labelled as mine.
+**CODE:** tab 6 (Cmd+7), [App.tsx:165-173](https://github.com/ganesh-codes404/squat-check/blob/571ff71/src/App.tsx#L165-L173).
 
-**CODE:** tab 6 (Cmd+7), App.tsx:165-173.
+This runs when I click apply.
 
-And this runs when I press apply.
+It reads the new rule.  
+Then it checks the same numbers again.  
+It doesn't need to  
+go through the video again.  
+So it's very fast.
 
-It reads the edited rules and assesses the same measurements again.
+**DO:** Open **03 The standard**, click **Reset to original**, then **Apply and re-assess**. Open **01 Analyse** and show that rep 1 depth is **Does not meet** again.
 
-It doesn't analyse the video again, so the result changes straight away.
-
-**DO:** Open **03 The standard**, click **Reset to original**, then **Apply and re-assess** (reset alone only changes the text). Open **01 Analyse** and show that rep 1 depth is **Does not meet** again.
-
-Back to the original rule, and the original result.
+And now I'll put it back.  
+Old rule, old result.
 
 ---
 
-## 9. Looking into a wrong result
+## 9. A bug I found
 
 *11:15 to 12:30*
 
-**CODE:** tab 7 (Cmd+8), live.ts:134-138. Don't open the live camera, just tell the story.
+**CODE:** tab 7 (Cmd+8), [live.ts:134-138](https://github.com/ganesh-codes404/squat-check/blob/571ff71/src/analysis/live.ts#L134-L138). Don't open the live camera, just tell the story.
 
-Here's one wrong result I looked into myself.
+Let me tell you about a bug.
 
-I also added a live camera mode that counts reps while you film.
+I also built a live camera mode.  
+It counts your reps as you film.
 
-It gives no verdicts.
+One day, I tried it on my webcam.  
+I walked in front of it,  
+and the count went up.  
+I had not done one squat.
 
-When I tried it on my own webcam, just walking around added reps.
+Why?  
+It only looked at  
+how far the hips went down.  
+When you walk away from a camera,  
+your hips move in the picture, too.
 
-The counter only watched how far the hips dropped in the picture, and walking away from the camera looks the same.
-
-The tests had all passed, because nobody walks in the test videos.
+All the tests had passed.  
+But nobody walks in the test videos.
 
 This is part of the fix.
 
-Somewhere in the movement the legs must really fold: the thigh tips far enough, or the knee bends far enough.
+Now the legs have to bend.  
+A walking step doesn't bend them enough.  
+And if your feet move,  
+the app drops that rep.
 
-A walking step does neither.
-
-A second check drops the movement if the feet move.
-
-It isn't perfect.
-
-From an angled view, if the plate hides the hips, the live counter can still miss a squat.
+It's not perfect.  
+If the plate hides your hips,  
+it can still miss a squat.
 
 ---
 
-## 10. How I used AI, and what I checked
+## 10. How I used AI
 
 *12:30 to 13:45*
 
 **DO:** App A, **01 Analyse**. Point at the **AI coach** box.
 
-Inside the app, a language model writes this explanation.
+An AI writes these words.  
+That's the only job it has.
 
-It gets the measurements and quotes as text, never the video.
+It gets the numbers and the quotes.  
+It never gets the video.
 
-**CODE:** tab 8 (click the tab), coach.ts:139-150.
+**CODE:** tab 8 (click the tab), [coach.ts:139-150](https://github.com/ganesh-codes404/squat-check/blob/571ff71/src/coach/coach.ts#L139-L150).
 
-And its text is checked.
+And the app checks what it writes.
 
-If it uses a number that isn't in its input, or contradicts the result, that text is thrown away.
+If it makes up a number,  
+that text is thrown away.  
+If it goes against the result,  
+that text is thrown away, too.
 
-I built the app with Claude Code.
+I also built the app with AI.  
+I used Claude Code.
 
-I set the direction and decided what counted as proof.
+I set the goal,  
+and I chose what counts as proof.  
+The AI wrote almost all the code.
 
-The AI wrote nearly all the code and tests.
+And it made mistakes.
 
-It made mistakes.
+Here's one.  
+It said the lifter's heels came up.  
+It had a number, and it had advice.
 
-The clearest one: an early version said the lifter's heels were lifting, with a number and advice from the document.
+But look at the video.  
+The shoes are flat on the floor.
 
-In the frames, the shoes were flat on the floor.
+The model had put the heel point  
+in the wrong place.  
+So now, the app does not judge heels.
 
-The model's heel point was sliding up the ankle.
+Then I ran it on real YouTube videos.
 
-So the app now says heel contact can't be judged from this view.
+It gave ninety results  
+that sounded sure.  
+Sixty-nine did not hold up.
 
-The biggest check was on real YouTube videos.
-
-The app gave ninety confident results, and sixty-nine of them were wrong or not supported by the frames.
-
-After the fixes it gives twenty-three.
-
-It says less now, but I trust it more.
+After the fixes, it gives twenty-three.  
+It says less now.  
+But I trust it more.
 
 ---
 
-## 11. What's done, what isn't, and close
+## 11. Where it stands
 
 *13:45 to 15:00*
 
 **DO:** App A, home page.
 
-So, where it stands.
+So, where are we now?
 
-The whole path works on a new video: upload, analysis, overlay and feedback.
+It works on a new video,  
+from start to end.  
+Nothing is faked.
 
-Nothing is mocked.
+There's one extra step.  
+For a YouTube or Drive link,  
+you need to run a small helper.  
+For an upload, you don't.
 
-One manual step: YouTube and Drive links need a small helper running on your computer.
+It took about six hours of AI work,  
+plus my own time to review.
 
-Uploads don't.
+What's still hard?
 
-It took roughly six hours of agent time over several sessions, plus my own review.
+It needs one person,  
+filmed from the side.  
+I've only tested it  
+in the browser Chrome is built on.  
+And it often says "cannot assess".
 
-Analysing a video costs nothing to run.
-
-What isn't solved: it needs one person, filmed square from the side, in a Chrome-type browser.
-
-It often says "cannot assess".
-
-And results can change with the browser's graphics setup: in one test browser, depth on rep one of your sample came out as "cannot assess" instead of "does not meet".
-
+The browser can change a result, too.  
+In one test browser,  
+depth on rep one of your sample  
+said "cannot assess".  
 I'd work on that first.
 
-After that, I'd test with more lifters and compare with a coach's own judgement.
+Then I'd test more people,  
+and ask a real coach to check.
 
-If you'd like to send a new video or change a rule, I'm happy to do it live.
+If you have a new video,  
+or a rule you want to change,  
+I'm happy to try it live.
 
 Thank you for your time.
 
