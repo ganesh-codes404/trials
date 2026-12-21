@@ -1,6 +1,6 @@
 # Squat Check demo script
 
-15 minutes, 11 scenes.
+15 minutes, 12 scenes. One browser tab.
 
 Product only: no code is shown.
 
@@ -13,20 +13,19 @@ Product only: no code is shown.
 ## Before you record
 
 1. Use Google Chrome. Turn on Do Not Disturb on the laptop and the phone.
-2. First tab (app A, Cmd+1): https://ganesh-codes404.github.io/squat-check/?delegate=CPU
-3. Second tab (app B, Cmd+2): the app again, for the other two videos.
-4. Videos are on your Desktop: `common_sample.mp4`, the JET Coaching clip and `lowres.webm`.
-5. Upload the sample once and check that rep 1 depth says **Does not meet**.
+2. Open one tab: https://ganesh-codes404.github.io/squat-check/?delegate=CPU
+3. Videos are on your Desktop: `common_sample.mp4`, the JET Coaching clip and `lowres.webm`.
+4. Upload the sample once and check that rep 1 depth says **Does not meet**.
 
 ---
 
-# Part 1: the product (about 5 minutes)
+# Part 1: the product (about 3½ minutes)
 
 ## 1. Opening
 
 *0:00 to 1:00*
 
-**DO:** App A, home page. Don't click yet.
+**DO:** Home page. Don't click yet.
 
 Hi, I'm Ganesh.  
 This is my squat analysis app.  
@@ -122,50 +121,11 @@ and the path of the bar.
 
 ---
 
-## 4. A good squat, and two questions
+# Part 2: how it works, on your sample (about 5 minutes)
 
-*3:30 to 5:00*
+## 4. From video to result
 
-**DO:** Go to app B. Upload the JET Coaching clip (about 45 seconds; cut the wait). Scroll to the green depth card.
-
-The app can also say "well done".
-
-This is a public clip  
-from JET Coaching.  
-Three deep squats, with no bar.
-
-Depth is good on all three.  
-The bar checks say "cannot assess",  
-because there is no bar.
-
-Now, if I owned the gym,  
-I'd ask two things.
-
-One.  
-Does this replace my coaches?  
-No.  
-It looks at six things, from one side.  
-A coach sees much more.  
-This is for when no coach is there.
-
-Two.  
-What if my coaches teach it another way?  
-Then you change the guide.  
-I'll do that in front of you, soon.
-
-There's one thing I don't know yet.  
-Will people trust an app  
-that says "I can't tell"?  
-I'd ask a few real gyms  
-before I try to sell it.
-
----
-
-# Part 2: how it works (about 10 minutes)
-
-## 5. From video to result
-
-*5:00 to 6:15*
+*3:30 to 4:45*
 
 **DO:** Open **04 How it works**. Scroll slowly.
 
@@ -205,11 +165,11 @@ But it depends on your device.
 
 ---
 
-## 6. One result up close
+## 5. One result up close
 
-*6:15 to 7:30*
+*4:45 to 6:00*
 
-**DO:** Go back to app A, where the sample is still open. Click **Rep 1**, go to the depth card and click the time, **1.68 s · frame 50**.
+**DO:** The sample is still open. Click **Rep 1**, go to the depth card and click the time, **1.68 s · frame 50**.
 
 This is your sample video.  
 Let's look at depth, on rep one.
@@ -249,9 +209,9 @@ is "cannot assess".
 
 ---
 
-## 7. When the video isn't good enough
+## 6. Rep two: when the app isn't sure
 
-*7:30 to 9:30*
+*6:00 to 6:45*
 
 **DO:** Click **Rep 2** and show its depth card.
 
@@ -287,31 +247,13 @@ and it sounded sure.
 That's the worst kind of mistake.  
 So I added this check.
 
-**DO:** Go to app B, click **New video** and upload `lowres.webm` (about 35 seconds; cut the wait). Show the warning, then a depth card.
-
-You also asked for a hard video.
-
-This is your sample again,  
-but made very small.  
-So I know what the answer should be.
-
-An early version passed it on depth.  
-That was wrong.
-
-Now it gives a warning.  
-It says the person is too small  
-in the picture.  
-It won't judge the body.  
-And it tells you  
-how to film it better.
-
 ---
 
-## 8. Change a rule
+## 7. Change a rule
 
-*9:30 to 11:15*
+*6:45 to 8:30*
 
-**DO:** Go to app A. Open **03 The standard**. Scroll down the page to **02 Edit the skill**. Scroll *inside the text box* to the depth rule, or press Cmd+F and search for `op: gt`. The line is `meets_when: { op: gt, value: 0 }`.
+**DO:** Open **03 The standard**. Scroll down the page to **02 Edit the skill**. Scroll *inside the text box* to the depth rule, or press Cmd+F and search for `op: gt`. The line is `meets_when: { op: gt, value: 0 }`.
 
 You said you might change a rule.  
 So let's try it.
@@ -369,11 +311,78 @@ Old rule, old result.
 
 ---
 
-## 9. A bug I found
+# Part 3: two more videos (about 3 minutes)
+
+## 8. A good squat, and two questions
+
+*8:30 to 10:00*
+
+**DO:** Click **New video** and upload the JET Coaching clip (about 45 seconds; cut the wait). Scroll to the green depth card.
+
+The app can also say "well done".
+
+This is a public clip  
+from JET Coaching.  
+Three deep squats, with no bar.
+
+Depth is good on all three.  
+The bar checks say "cannot assess",  
+because there is no bar.
+
+Now, if I owned the gym,  
+I'd ask two things.
+
+One.  
+Does this replace my coaches?  
+No.  
+It looks at six things, from one side.  
+A coach sees much more.  
+This is for when no coach is there.
+
+Two.  
+What if my coaches teach it another way?  
+Then you change the guide,  
+like I just did.
+
+There's one thing I don't know yet.  
+Will people trust an app  
+that says "I can't tell"?  
+I'd ask a few real gyms  
+before I try to sell it.
+
+---
+
+## 9. A hard video
+
+*10:00 to 11:15*
+
+**DO:** Click **New video** and upload `lowres.webm` (about 35 seconds; cut the wait). Show the warning, then a depth card.
+
+You also asked for a hard video.
+
+This is your sample again,  
+but made very small.  
+So I know what the answer should be.
+
+An early version passed it on depth.  
+That was wrong.
+
+Now it gives a warning.  
+It says the person is too small  
+in the picture.  
+It won't judge the body.  
+And it tells you  
+how to film it better.
+
+---
+
+# Part 4: the story behind it (about 4 minutes)
+
+## 10. A bug I found
 
 *11:15 to 12:30*
 
-**DO:** App A, home page. Don't open the live camera, just tell the story.
+**DO:** Home page. Don't open the live camera, just tell the story.
 
 Let me tell you about a bug.
 
@@ -407,11 +416,11 @@ it can still miss a squat.
 
 ---
 
-## 10. How I used AI
+## 11. How I used AI
 
 *12:30 to 13:45*
 
-**DO:** App A, **01 Analyse**. Point at the **AI coach** box.
+**DO:** **01 Analyse**. Point at the **AI coach** box.
 
 An AI writes these words.  
 That's the only job it has.
@@ -460,11 +469,11 @@ But I trust it more.
 
 ---
 
-## 11. Where it stands
+## 12. Where it stands
 
 *13:45 to 15:00*
 
-**DO:** App A, home page.
+**DO:** Home page.
 
 So, where are we now?
 
