@@ -2,7 +2,9 @@
 
 15 minutes, 11 scenes.
 
-**DO** = what to do on the laptop. **CODE** = switch to that browser tab. Everything else is what you say.
+Product only: no code is shown.
+
+**DO** = what to do on the laptop. Everything else is what you say.
 
 **How to read it:** one block is one breath. Finish the block, breathe at the gap, look up, then go on. If you slip, stop, breathe, and say the whole block again. You can cut the slip out later.
 
@@ -12,20 +14,9 @@
 
 1. Use Google Chrome. Turn on Do Not Disturb on the laptop and the phone.
 2. First tab (app A, Cmd+1): https://ganesh-codes404.github.io/squat-check/?delegate=CPU
-3. Next, open these eight code tabs in order, zoomed to 150%:
-
-   - Code tab 1 (Cmd+2): [pipeline.ts:73-88](https://github.com/ganesh-codes404/squat-check/blob/571ff71/src/analysis/pipeline.ts#L73-L88)
-   - Code tab 2 (Cmd+3): [process.ts:486-489](https://github.com/ganesh-codes404/squat-check/blob/571ff71/src/analysis/process.ts#L486-L489)
-   - Code tab 3 (Cmd+4): [skill.ts:151-152](https://github.com/ganesh-codes404/squat-check/blob/571ff71/src/skill/skill.ts#L151-L152)
-   - Code tab 4 (Cmd+5): [process.ts:810-813](https://github.com/ganesh-codes404/squat-check/blob/571ff71/src/analysis/process.ts#L810-L813)
-   - Code tab 5 (Cmd+6): [criteria.yaml:67-74](https://github.com/ganesh-codes404/squat-check/blob/571ff71/skill/criteria.yaml#L67-L74)
-   - Code tab 6 (Cmd+7): [App.tsx:165-173](https://github.com/ganesh-codes404/squat-check/blob/571ff71/src/App.tsx#L165-L173)
-   - Code tab 7 (Cmd+8): [live.ts:134-138](https://github.com/ganesh-codes404/squat-check/blob/571ff71/src/analysis/live.ts#L134-L138)
-   - Code tab 8 (click the tab): [coach.ts:139-150](https://github.com/ganesh-codes404/squat-check/blob/571ff71/src/coach/coach.ts#L139-L150)
-
-4. Last tab (app B, Cmd+9): the app again, for the other two videos.
-5. Videos are on your Desktop: `common_sample.mp4`, the JET Coaching clip and `lowres.webm`.
-6. Upload the sample once and check that rep 1 depth says **Does not meet**.
+3. Second tab (app B, Cmd+2): the app again, for the other two videos.
+4. Videos are on your Desktop: `common_sample.mp4`, the JET Coaching clip and `lowres.webm`.
+5. Upload the sample once and check that rep 1 depth says **Does not meet**.
 
 ---
 
@@ -198,13 +189,7 @@ And hip drive.
 Last, it checks each number  
 against the rules.
 
-**CODE:** tab 1 (Cmd+2), [pipeline.ts:73-88](https://github.com/ganesh-codes404/squat-check/blob/571ff71/src/analysis/pipeline.ts#L73-L88).
-
-Here is that path in the code.
-
-Get the frames.  
-Find the reps, and measure them.  
-Then do one more check  
+There's one more check  
 at the bottom of each rep.  
 I'll come back to that one.
 
@@ -248,20 +233,10 @@ A hollow dot is a guess.
 The app never uses a guess  
 to pass or fail you.
 
-**CODE:** tab 2 (Cmd+3), [process.ts:486-489](https://github.com/ganesh-codes404/squat-check/blob/571ff71/src/analysis/process.ts#L486-L489).
-
-This is where that number is made.
-
-It finds the top of the knee.  
-Then it checks how far  
-the hip is below it.  
-It divides that by the thigh length.  
+Why use the thigh length?  
 So it works for tall and short people.
 
-**CODE:** tab 3 (Cmd+4), [skill.ts:151-152](https://github.com/ganesh-codes404/squat-check/blob/571ff71/src/skill/skill.ts#L151-L152).
-
-And this line makes the call.
-
+How does it make the call?  
 Every number has an error margin.
 
 If you clear the limit  
@@ -296,10 +271,6 @@ by about thirty percent.
 
 The model doesn't agree with itself.  
 So the app should not sound sure.
-
-**CODE:** tab 4 (Cmd+5), [process.ts:810-813](https://github.com/ganesh-codes404/squat-check/blob/571ff71/src/analysis/process.ts#L810-L813).
-
-Here it is in the code.
 
 If the mirror answer moves  
 by more than the margin,  
@@ -377,12 +348,8 @@ Now it's too close to call.
 We are about five away from the limit.  
 But the margin is twelve.
 
-**CODE:** tab 5 (Cmd+6), [criteria.yaml:67-74](https://github.com/ganesh-codes404/squat-check/blob/571ff71/skill/criteria.yaml#L67-L74).
-
-This is the same rule in the code.
-
-It also says  
-where the limit came from.  
+Each result also says  
+where its limit came from.  
 This one is from your guide.
 
 Some parts of the guide  
@@ -390,15 +357,10 @@ only say "about", or "a little".
 There, I had to pick a number.  
 And the app says that it's mine.
 
-**CODE:** tab 6 (Cmd+7), [App.tsx:165-173](https://github.com/ganesh-codes404/squat-check/blob/571ff71/src/App.tsx#L165-L173).
-
-This runs when I click apply.
-
-It reads the new rule.  
-Then it checks the same numbers again.  
+Did you see how fast that was?  
+It checks the same numbers again.  
 It doesn't need to  
-go through the video again.  
-So it's very fast.
+go through the video again.
 
 **DO:** Open **03 The standard**, click **Reset to original**, then **Apply and re-assess**. Open **01 Analyse** and show that rep 1 depth is **Does not meet** again.
 
@@ -411,7 +373,7 @@ Old rule, old result.
 
 *11:15 to 12:30*
 
-**CODE:** tab 7 (Cmd+8), [live.ts:134-138](https://github.com/ganesh-codes404/squat-check/blob/571ff71/src/analysis/live.ts#L134-L138). Don't open the live camera, just tell the story.
+**DO:** App A, home page. Don't open the live camera, just tell the story.
 
 Let me tell you about a bug.
 
@@ -432,7 +394,7 @@ your hips move in the picture, too.
 All the tests had passed.  
 But nobody walks in the test videos.
 
-This is part of the fix.
+So I fixed it.
 
 Now the legs have to bend.  
 A walking step doesn't bend them enough.  
@@ -457,8 +419,6 @@ That's the only job it has.
 It gets the numbers and the quotes.  
 It never gets the video.
 
-**CODE:** tab 8 (click the tab), [coach.ts:139-150](https://github.com/ganesh-codes404/squat-check/blob/571ff71/src/coach/coach.ts#L139-L150).
-
 And the app checks what it writes.
 
 If it makes up a number,  
@@ -469,8 +429,10 @@ that text is thrown away, too.
 I also built the app with AI.  
 I used Claude Code.
 
-I set the goal,  
-and I chose what counts as proof.  
+I set the goal.  
+I chose the platform  
+and the AI models.  
+I decided what counts as proof.  
 The AI wrote almost all the code.
 
 And it made mistakes.
